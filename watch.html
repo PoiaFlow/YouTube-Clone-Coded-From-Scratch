@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/output.css">
+    <link rel="stylesheet" href="fontawesome-free-7.2.0-web/css/all.css">
+    <link rel="stylesheet" href="styles/index.css">
+    <title>Document</title>
+</head>
+
+<body class=" dark:bg-[#0f0f0f] overflow-y-auto scrollbar-thin " style="box-sizing: border-box; margin: 0; padding: 0; "
+    x-data="{ sidbar: true , small: false , under:false}">
+
+
+    <section class=" fixed z-30 bg-black/20 h-full w-full flex  dark:bg-white/15  " x-show="small">
+        <div class="sidebar h-full  z-30 w-400px bg-whit overflow-y-auto bg-white dark:text-white dark:dark:bg-[#040404]"
+            @click.outside="small = false ">
+            <div
+                class=" h-12 w-62 md:w-64 p-2 flex items-center gap-2.5 absolute z-0 bg-white dark:text-white dark:dark:bg-[#000000]">
+                <button @click="small = !small" class="  px-4"><i
+                        class="fa-solid fa-bars text-xl hover:bg-gray-200 dark:hover:bg-gray-800  cursor-pointer"></i></button>
+                <!-- <img src="img/Untitled-1.png" class=" h-6 w-auto" alt=""> -->
+                <div class=" h-full w-full  flex items-center "><i
+                        class="fa-brands fa-youtube text-2xl text-red-600 tracking-[-2px]  "><span
+                            class=" text-black dark:text-white font-bold ">YouTube</span></i></div>
+            </div>
+            <div class=" h-fit w-full border-b-[1px] border-gray-300 pb-2 mt-12 px-5   ">
+                <div>
+                    <a href="index.html" target="_self"
+                        class=" h-11 w-full bg-gray-100 dark:bg-gray-500 dark:hover:bg-gray-800 hover:bg-gray-200 cursor-pointer rounded-xl flex items-center gap-6 px-3 font-semibold ">
+                        <img src="img/house-svgrepo-com.svg" class=" h-5 w-6" alt="">
+                        <h1 class=" text-base">Home</h1>
+                    </a>
+                </div>
+                <div
+                    class=" h-11 w-full dark:hover:bg-gray-800 hover:bg-gray-100 rounded-xl cursor-pointer  flex items-center gap-6 px-3 font-base  ">
+                    <img src="img/video-file-list-svgrepo-com.svg" class=" h-5 w-6" alt="">
+                    <h1>Shorts</h1>
+                </div>
+            </div>
+            <div class=" h-fit  md:w-full border-b-[1px] border-gray-300 py-1 px-5   ">
+                <div
+                    class=" h-11 w-full hover:bg-gray-100 dark:hover:bg-gray-800 cursor-pointer rounded-xl flex items-center gap-6 px-3 font-semibold ">
+                    <h1>Subscriptions <i class="fa-solid fa-angle-right text-xs"></i></h1>
+                </div>
+                <div
+                    class=" h-11 w-full hover:bg-gray-100 dark:hover:bg-gray-800 rounded-xl cursor-pointer  flex items-center gap-6 px-3 font-base  ">
+                    <img src="img/OIF.jpg " class=" h-6 w-6 rounded-full" alt="">
+                    <h1>BBC Persian</h1>
+                    <i class="fa-solid fa-satellite-dish text-red-600 font-light"></i>
+                </div>
+            </div>
+
+            <div class=" h-fit  md:w-full border-b-[1px]  border-gray-300 py-1 dark:text-white text-gray-700 px-5 ">
+                <div
+                    class=" h-10 w-full dark:hover:bg-gray-800 hover:bg-gray-100 cursor-pointer rounded-xl flex items-center gap-6 px-3 font-semibold ">
+                    <h1>You<i class="fa-solid fa-angle-right text-xs "></i></h1>
+                </div>
+                <div
+                    class=" h-10 w-full dark:hover:bg-gray-800 hover:bg-gray-100 cursor-pointer rounded-xl flex items-center gap-6 px-3 tracking-tighter font-base ">
+                    <i class="fa-regular fa-circle-user text-[1.3rem] "></i>
+                    <p>Your Channels</p>
+                </div>
+                <div
+                    class=" h-10 w-full dark:hover:bg-gray-800 hover:bg-gray-100 cursor-pointer rounded-xl flex items-center gap-6 px-3 tracking-tighter font-base ">
+                    <i class="fa-solid fa-clock-rotate-left  text-[1.3rem] font-extralight"></i>
+                    <p>History</p>
+                </div>
+                <div
+                    class=" h-10 w-full dark:hover:bg-gray-800 hover:bg-gray-100 cursor-pointer rounded-xl flex items-center gap-6 px-3 tracking-tighter font-base ">
+                    <i class="fa-solid fa-shuffle text-[1.3rem] font-extralight"></i>
+                    <p>Playlists</p>
+                </div>
+                <div
+                    class=" h-10 w-full dark:hover:bg-gray-800 hover:bg-gray-100 cursor-pointer rounded-xl flex items-center gap-6 px-3 tracking-tighter font-base ">
+                    <i class="fa-regular fa-clock text-[1.3rem] font-extralight"></i>
+                    <p>Whatch Later</p>
+                </div>
+                <div
+                    class=" h-10 w-full dark:hover:bg-gray-800 hover:bg-gray-100 cursor-pointer rounded-xl flex items-center gap-6 px-3 tracking-tighter font-base ">
+                    <i class="fa-regular fa-thumbs-up text-[1.3rem] font-extralight"></i>
+                    <p>Liked Videos</p>
+                </div>
+                <div
+                    class=" h-10 w-full dark:hover:bg-gray-800 hover:bg-gray-100 cursor-pointer rounded-xl flex items-center gap-6 px-3 tracking-tighter font-base ">
+                    <i class="fa-solid fa-tv text-[1.3rem] font-extralight"></i>
+                    <p>Your Videos</p>
+                </div>
+                <div
+                    class=" h-10 w-full dark:hover:bg-gray-800 hover:bg-gray-100 cursor-pointer rounded-xl flex items-center gap-6 px-3 tracking-tighter font-base ">
+                    <i class="fa-regular fa-circle-down text-[1.3rem] font-extralight"></i>
+                    <p>Downloads</p>
+                </div>
+
+            </div>
+            <div class=" h-fit  md:w-full border-b-[1px] border-gray-300 py-2   px-5 ">
+                <div
+                    class=" h-11 w-full dark:hover:bg-gray-800 hover:bg-gray-100 cursor-pointer rounded-xl flex items-center gap-6 px-3 font-semibold ">
+                    <h1>More For YouTube </h1>
+                </div>
+                <div
+                    class=" h-11 w-full dark:hover:bg-gray-800 hover:bg-gray-100 rounded-xl cursor-pointer  flex items-center gap-6 px-3 font-base  ">
+                    <i class="fa-brands fa-youtube text-xl text-red-600 "></i>
+                    <h1>To premiume for $0</h1>
+                </div>
+                <div
+                    class=" h-11 w-full  dark:hover:bg-gray-800 hover:bg-gray-100 rounded-xl cursor-pointer  flex items-center gap-6 px-3 font-base  ">
+                    <i class="fa-solid fa-circle-play text-red-600 text-xl"></i>
+                    <h1>YouTube Music</h1>
+                </div>
+                <div
+                    class=" h-11 w-full dark:hover:bg-gray-800 hover:bg-gray-100 rounded-xl cursor-pointer  flex items-center gap-6 px-3 font-base  ">
+                    <i class="fa-solid fa-seedling text-red-600 text-xl"></i>
+                    <h1>YouTube kids</h1>
+                </div>
+            </div>
+            <div class=" h-fit  md:w-full border-b-[1px] border-gray-300 py-2  px-5  " x-data="{moreOption:false }">
+                <div
+                    class=" h-11 w-full dark:hover:bg-gray-800 hover:bg-gray-100 cursor-pointer rounded-xl flex items-center gap-6 px-3 font-semibold ">
+                    <h1>Explore</h1>
+                </div>
+                <div
+                    class=" h-11 w-full dark:hover:bg-gray-800 hover:bg-gray-100 rounded-xl cursor-pointer  flex items-center gap-6 px-3 font-base  ">
+                    <i class="fa-brands fa-itunes-note text-2xl"></i>
+                    <h1>Music</h1>
+                </div>
+                <div
+                    class=" h-11 w-full dark:hover:bg-gray-800 hover:bg-gray-100 rounded-xl cursor-pointer  flex items-center gap-6 px-3 font-base  ">
+                    <i class="fa-solid fa-dice text-2xl"></i>
+                    <h1>Gaming</h1>
+                </div>
+                <div
+                    class=" h-11 w-full dark:hover:bg-gray-800 hover:bg-gray-100 rounded-xl cursor-pointer  flex items-center gap-6 px-3 font-base  ">
+                    <i class="fa-solid fa-newspaper"></i>
+                    <h1>News</h1>
+                </div>
+                <div
+                    class=" h-11 w-full dark:hover:bg-gray-800 hover:bg-gray-100 rounded-xl cursor-pointer  flex items-center gap-6 px-3 font-base  ">
+                    <button @click="moreOption = !moreOption " x-text=" moreOption ? 'show less' : ' show more'"
+                        class="tracking-tighter flex gap-3 items-center"><i class="fa-solid fa-angle-down"></i>
+                    </button>
+                </div>
+                <div x-show="moreOption"
+                    class=" h-11 w-full dark:hover:bg-gray-800 hover:bg-gray-100 rounded-xl cursor-pointer  flex items-center gap-6 px-3 font-base  ">
+                    <i class="fa-solid fa-medal text-2xl"></i>
+                    <h1>Sports</h1>
+                </div>
+                <div x-show="moreOption"
+                    class=" h-11 w-full dark:hover:bg-gray-800 hover:bg-gray-100 rounded-xl cursor-pointer  flex items-center gap-6 px-3 font-base  ">
+                    <i class="fa-solid fa-basketball text-2xl"></i>
+                    <h1>Playable</h1>
+                </div>
+            </div>
+            <div class=" h-fit  md:w-full border-b-[1px] border-gray-300 py-1   px-5 ">
+                <div
+                    class=" h-11 w-full dark:hover:bg-gray-800 hover:bg-gray-100 cursor-pointer rounded-xl flex items-center gap-6 px-3 font-semibold ">
+                    <i class="fa-regular fa-flag"></i>
+                    <h1>Report History </h1>
+                </div>
+            </div>
+
+            <div
+                class=" h-fit  md:w-full  border-gray-300 py-1  p-5 text-gray-500 text-[12px] font-bold flex flex-col  px-5">
+                <div class=" flex gap-1.5"><a href="">about</a><a href="">Press</a><a href="">Copyright</a><br>
+                </div>
+                <div class=" flex gap-1.5"><a href="">ContactUs</a><a href="">Creators</a><a href="">Advertisers</a>
+                </div>
+                <div><a href=""></a>Developers</div>
+            </div>
+            <div
+                class=" h-fit  md:w-full  border-gray-300 py-1  pl-5 text-gray-500 text-[12px] font-bold flex flex-col  px-5 ">
+                <div class=" flex gap-1.5"><a href="">terms</a><a href="">Privacy</a><a href="">Policy&
+                        Safety</a><br>
+                </div>
+                <div class=" flex gap-1.5"><a href="">How YouTube Works</a></div>
+                <div><a href=""></a>Test New features</div>
+            </div>
+            <div
+                class=" h-fit  md:w-full  border-gray-300 py-1  pl-5 text-gray-500 text-[14px] font-bold flex flex-col  px-5">
+                <div class=" flex gap-2 items-center "><i class="fa-regular fa-copyright"></i>2026 AliSina</div>
+            </div>
+
+        </div>
+        <div class=" h-full w-1/2 "></div>
+    </section>
+
+    <div id="voicePopup" class="hidden fixed inset-0 z-20 bg-black/60 flex  items-center justify-center">
+        <div class="relative w-[420px] h-[350px] text-center bg-white dark:bg-[#212121] rounded-2xl p-8 "
+            @click.outside="">
+            <h2 class="text-2xl dark:text-white"> Search with your voice</h2>
+            <div class="flex justify-center mt-10 ">
+                <div class="w-24 h-24 rounded-full bg-red-500 flex items-center justify-center">
+                    <i class="fa-solid fa-microphone text-4xl text-white animate-pulse"></i>
+                </div>
+            </div>
+            <p id="status" class="text-center mt-8 text-gray-500">
+                Click the microphone
+            </p>
+            <button id="closeVoice"
+                class="dark:text-white hover:bg-gray-300 dark:hover:bg-gray-800 absolute top-5 right-5">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+    </div>
+
+    <section
+        class="h-12 fixed  z-8 bg-white  md:h-14 w-full grid grid-cols-2 md:grid md:grid-cols-12 dark:bg-[#000000] dark:text-white"
+        x-data="{ search:false, notiPopup: false}">
+
+        <div x-show="search" class=" h-12 w-full  absolute flex bg-gray-50 items-center dark:bg-[#0f0f0f]">
+            <div class="h-[80%] flex items-center justify-center w-[15%] "><button @click="search = !search"
+                    class=" cursor-pointer hover:bg-gray-100  dark:hover:bg-gray-700"><i
+                        class="fa-solid fa-angle-left text-xl "></i></button>
+            </div>
+            <div class=" flex  h-[80%] w-[85%]  px-5 dark:bg-[#0f0f0f]">
+                <input type="search" placeholder="Search"
+                    class="searchInput  px-4 dark:bg-[#1b1b1b] dark:text-white text-black text-[1rem] h-full w-full focus:outline-1 focus:outline-sky-400   border-[1px] border-gray-300 rounded-l-full   ">
+                <button class="searchBtn  dark:bg-[#646464] px-6 bg-gray-100 h-full hover:bg-gray-200 cursor-pointer border-[1px] border-gray-300
+                rounded-r-full  "><img class=" h-6 w-auto" src="img/search-alt-1-svgrepo-com.svg" alt=""></button>
+            </div>
+        </div>
+
+        <div class="  h-full col-span-1 md:col-span-3    flex items-center gap-2.5 ">
+            <button @click="small = !small" class="  px-4 dark:bg-[#0f0f0f]"><i
+                    class="fa-solid fa-bars text-xl dark:hover:bg-gray-800 hover:bg-gray-200 cursor-pointer"></i></button>
+
+            <div class=" h-full w-full  flex items-center "><i
+                    class="fa-brands fa-youtube text-2xl text-red-600 tracking-[-2px]  "><span
+                        class=" text-black dark:text-white font-bold ">YouTube</span></i></div>
+
+        </div>
+        <div id="searchContainer" class="  md:col-span-6 hidden  md:flex justify-center gap-2 items-center ">
+            <div class=" hidden  relative h-full p-2 w-[77%] group md:flex   ">
+                <input id="searchInput" type="search" placeholder="Search"
+                    class="searchInput px-4 dark:bg-[#121212]  dark:text-white text-black text-[1rem] h-full w-full focus:outline-1 focus:outline-sky-400   border-[1px] dark:border-gray-700 border-gray-300 rounded-l-full   ">
+                <button class="searchBtn dark:bg-[#3b3c46] px-6 bg-gray-100 h-full hover:bg-gray-200 cursor-pointer border-[1px] border-gray-300 dark:border-gray-700 
+                rounded-r-full "><img class=" h-6 w-auto" src="img/search-alt-1-svgrepo-com.svg" alt=""></button>
+            </div>
+
+
+            <button id="voiceBtn"
+                class="w-10 h-10 rounded-full bg-gray-100 hover:bg-gray-200 dark:bg-[#222222] dark:hover:bg-[#3f3f3f] transition  duration-200 flex items-center justify-center">
+                <i class="fa-solid fa-microphone"></i>
+            </button>
+
+        </div>
+        <div class="md:col-span-3 flex justify-end md:px-4 md:gap-4 items-center pr-6 gap-1.5 ">
+            <button id="phoneSearchBtn"
+                class=" flex md:hidden cursor-pointer p-2 dark:bg-white rounded hover:bg-gray-100 "
+                @click="search = !search"> <img src="img/search-alt-1-svgrepo-com.svg " class=" h-5 w-auto"
+                    alt=""></button>
+            <button class=" rounded-full h-7 w-12 bg-black hover:bg-gray-200 dark:bg-white/30 hover:duration-200"
+                id="themeBtn">🌙</button>
+            <button
+                class="md:h-9 h-8 w-fit px-2 dark:bg-[#000000] dark:hover:bg-gray-800 bg-gray-100 rounded-full hover:bg-gray-200 cursor-pointer flex gap-1 text-[17px] items-center "><i
+                    class="fa-solid fa-plus "></i> Create</button>
+            <button @click=" notiPopup = !notiPopup"
+                class=" hidden md:block h-7 w-7 bg-gray-100 rounded-full text-xl dark:bg-black dark:hover:bg-gray-900  items-center justify-center hover:bg-gray-200 cursor-pointer"><i
+                    class="fa-regular fa-bell text-xl dark:text-white "></i><span
+                    class="min-h-[4px] min-w-[4px] px-[3px] absolute top-2.5  right-14 text-white bg-red-500 rounded-full text-xs flex items-center justify-center">24</span></button>
+            <button class=" hover:bg-gray-200 cursor-pointer dark:hover:bg-gray-800 h-7 w-7 rounded-full"><i
+                    class="fa-regular fa-circle-user  text-[1.3rem] "></i></button>
+        </div>
+
+        <div x-show="notiPopup" @click.outside=" notiPopup = false"
+            class=" top-20  left-20 absolute h-100 w-200 b-gray-400/70 z-10 flex items-center justify-center bg-red-500 ">
+            <div class="min-h-full w-1/3 bg-amber-400   "></div>
+        </div>
+    </section>
+
+
+    <main class="h-fit flex flex-col md:flex-row overflow-hidden gap-2 px-2 md:px-15 pr-6 md:pr-0 pt-15  ">
+
+        <!-- Left -->
+        <section class="md:flex-1 h-fit w-full  py-2 " x-data="{ replies:false}">
+            <div class=" md:h-140 h-full w-full pr-0 rounded-2xl">
+                <video id="watchVideo" controls loop muted class="rounded-xl h-full w-auto">
+                    <source id="watchVideoSource" src="videos/WhatsApp Video 2026-03-12 at 11.12.46 AM.mp4"
+                        type="video/mp4">
+                </video>
+            </div>
+            <div class="h-fit w-full ">
+                <h1 id="watchTitle" class=" text-xl font-bold dark:text-white/80">Mortaza Pashaei(_Qalbi Khijalaty_)
+                </h1>
+                <div class=" md:h-14 h-fit  md:flex">
+                    <div class=" h-full md:w-[40%]  flex items-center gap-3 my-3  ">
+                        <img id="watchChannelAvatar" src="img/youTubeThumbnail.jpg" class="h-11 w-11 rounded-full"
+                            alt="">
+                        <div class=" flex flex-col justify-center">
+                            <p id="watchChannelName" class=" text-[18px] font-semibold dark:text-white">Vibe Music Zoon
+                            </p>
+                            <p id="watchChannelSub" class=" text-gray-600 text-[14px] font-semibold">30k subscribers</p>
+                        </div>
+                        <button id="subBtn"
+                            class=" ml-8 font-semibold dark:bg-white  dark:text-black hover:bg-black/60 dark:hover:bg-white/60 cursor-pointer md:h-9 md:w-27 h-7 w-24   text-[14px] md:text-base bg-black text-white rounded-full">Subscribe</button>
+                    </div>
+                    <div class=" h-full md:w-[60%] flex justify-start md:justify-end gap-3 items-center relative  "
+                        x-data="{elips:false}">
+                        <div
+                            class="reaction md:h-10 h-8 w-fit bg-gray-200/60 dark:bg-white/25 dark:text-white border-[1px] dark:border-gray-500  border-gray-200 rounded-full backdrop-blur-md flex items-center py-2">
+                            <div class="px-5 w-fit h-full flex items-center border-r-2 border-gray-400 "><button
+                                    class=" likeBtn"><i
+                                        class="likeIcon fa-regular text-xl md:text-2xl fa-thumbs-up"><span
+                                            class="likeCount text-xl w-fit">10</span></i></button></div><button
+                                class="dislikeBtn  px-2"><i
+                                    class="fa-regular fa-thumbs-down text-xl md:text-2xl dislikeIcon"></i></button>
+                        </div>
+                        <button
+                            class=" transition md:h-10 h-8 w-23 justify-center dark:bg-white/25 dark:text-white  bg-gray-200/60 border-[1px] border-gray-200 dark:border-gray-500 rounded-full backdrop-blur-md flex items-center py-2">
+                            <i class="fa-solid fa-share text-xl md:text-2xl"></i>Share
+                        </button>
+                        <button
+                            class="transition md:h-10 h-8 w-23 justify-center dark:bg-white/25 dark:text-white  bg-gray-200/60 border-[1px] border-gray-200 dark:border-gray-500 rounded-full backdrop-blur-md flex items-center py-2">
+                            <img src="img/gemini.png" class=" h-7 w-7 " alt="">Ask
+                        </button>
+                        <button id="downloadBtn"
+                            class="hidden transition md:block md:h-10 h-8 w-fit px-3 justify-center dark:bg-white/25 dark:text-white  bg-gray-200/60 border-[1px] border-gray-200 dark:border-gray-500 rounded-full backdrop-blur-md flex items-center py-2">
+                            <i class="fa-solid fa-download text-xl md:text-2xl"></i>Download
+                        </button>
+                        <button @click="elips = !elips" @click.outside="elips = false"
+                            class=" md:h-10 h-8 w-fit p-3 justify-center dark:bg-white/25 dark:text-white  bg-gray-200/60 border-[1px] border-gray-200 dark:border-gray-500 rounded-full backdrop-blur-md flex items-center ">
+                            <i class="fa-solid fa-ellipsis"></i>
+
+                        </button>
+                        <div x-show="elips"
+                            class="dark:text-white/80 absolute z-10 right-5 md:right-0 top-12 h-fit w-fit flex flex-col items-start bg-amber-50 border-[1px] border-gray-300 dark:bg-black rounded  p-2 gap-2  ">
+                            <button><i class="fa-regular fa-bookmark"></i>Save</button>
+                            <button><i class="fa-regular fa-flag"></i>Report</button>
+                            <button class="md:hidden"><i class="fa-solid fa-download "></i>Download</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="min-h-22 h-fit p-2 mt-2 rounded bg-[#eeeeee] dark:hover:bg-white/20 hover:bg-amber-50 dark:bg-gray-400/20 dark:text-white">
+                <div class="font-semibold text-[14px]"> 120K views • 2 weeks ago</div>
+                <div x-data="{ open: false }" class="  rounded-xl ">
+                    <div :class="open ? '' : 'line-clamp-2'" class="">
+                        <div class="text-[16px] ">
+                            <p>
+                                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Omnis ducimus aliquam
+                                praesentium
+                                molestias deleniti neque porro? Blanditiis, perferendis fuga. Laudantium possimus ipsum
+                                alias
+                                nam consequuntur? Ex voluptatum labore magnam omnis!
+                                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Omnis ducimus aliquam
+                                praesentium
+                                molestias deleniti neque porro? Blanditiis, perferendis fuga. Laudantium possimus ipsum
+                                alias
+                                nam consequuntur? Ex voluptatum labore magnam omnis!
+
+                                We will create:
+                            </p>
+                            <ul class=" text-[16px] mt-3">
+                                <li> Responsive Navbar</li>
+                                <li> Sidebar</li>
+                                <li> Search</li>
+                                <li> Voice Search</li>
+                                <li> Watch Page</li>
+                                <li>Dark Mode</li>
+                                <li>Infinite Scroll</li>
+                            </ul>
+
+                        </div>
+                    </div>
+                    <button @click="open = !open" class="font-semibold " x-text="open? 'show less' : 'show more'"> Show
+                        More</button>
+                </div>
+
+
+            </div>
+            <div class=" md:block hidden">
+                <div class=" w-full h-fit flex gap-7 mt-3 ">
+                    <h1 class=" h-fit text-xl font-semibold dark:text-white tracking-tighter">10 comments</h1>
+                    <button class=" text-base font-semibold text-gray-700"><i
+                            class="fa-solid fa-arrow-down-wide-short"></i>Sort by</button>
+                </div>
+                <div class=" flex gap-4 mt-3">
+                    <img src="img/OIF.jpg" class="h-8 w-8 rounded-full" alt="">
+                    <div class=" flex-1">
+                        <input type="text" placeholder="add a comment"
+                            class="w-full border-b border-gray-400 bg-transparent outline-none  pb-2  dark:text-white">
+                    </div>
+                </div>
+                <div class="flex gap-3 mt-6 dark:text-white">
+
+                    <!-- User avatar -->
+                    <img src="img/OIF.jpg" class="w-10 h-10 rounded-full object-cover">
+
+                    <div class="flex-1">
+
+                        <!-- username -->
+                        <div class="flex items-center gap-2">
+                            <span class="font-semibold text-sm">@alisina</span>
+                            <span class="text-gray-500 text-sm">4 days ago</span>
+                        </div>
+
+                        <!-- comment -->
+                        <p class="mt-1 text-sm">
+                            This is the best video I have ever seen.
+                        </p>
+
+                        <!-- buttons -->
+                        <div class="flex items-center gap-5 mt-2 reaction ">
+
+
+                            <button class="likeBtn flex items-center gap-1">
+                                <i class="likeIcon fa-regular text-sm fa-thumbs-up"></i>
+                                <span class="likeCount">8</span>
+                            </button>
+
+                            <button class="dislikeBtn">
+                                <i class="dislikeIcon fa-regular fa-thumbs-down text-sm "></i>
+                            </button>
+
+
+                            <button @click="replies = !replies" class="font-semibold text-sm">
+                                Reply
+                            </button>
+
+                        </div>
+
+                    </div>
+                </div>
+                <div x-show="replies" class=" h-fit w-auto pl-16 dark:text-white">
+                    <div class=" flex gap-4 mt-3">
+                        <img src="img/OIF.jpg" class="h-8 w-8 rounded-full" alt="">
+                        <div class=" flex-1">
+                            <input type="text" placeholder="add a comment"
+                                class="w-full border-b border-gray-400 bg-transparent outline-none  pb-2  dark:text-white">
+                        </div>
+                    </div>
+                    <div class=" w-full flex gap-4 justify-end mr-4 items-center">
+                        <button @click="replies = false"
+                            class=" text-sm border-gray-400 border-[1px] md:text-[18px]  font-semibold px-3 py-2 hover:bg-gray-300 dark:bg-white/30 dark:hover:bg-white/20 dark:text-white backdrop-blur-sm bg-amber-100/50 rounded">cancel</button>
+                        <button
+                            class=" text-sm border-gray-400 border-[1px] md:text-[18px]  font-semibold px-3 py-2 hover:bg-gray-300 dark:bg-white/30 dark:hover:bg-white/20 dark:text-white backdrop-blur-sm bg-amber-100/50 rounded">reply</button>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Right -->
+        <aside class="h-fit md:w-[440px] w-[450px] md:pr-8   ">
+            <div class=" h-fit py-1 p-0 dark:bg-[#040404] bg-white ">
+                <div class="  w-full flex items-center    " x-data="{
+                showLeft:false,
+
+                update(){
+                    this.showLeft =
+                    this.$refs.list.scrollLeft > 0
+                 }
+                }">
+                    <button x-show="showLeft" @click="$refs.list.scrollBy({ left: -300, behavior: 'smooth'})"
+                        class="  rounded-full top-6 p-1 bg-gray-100 hover:bg-gray-400 cursor-pointer   ">
+                        <i class="fa-solid fa-angle-left text-xl"></i></button>
+
+                    <div x-ref="list" @scroll="update()"
+                        class=" hide-scrollbar dark:text-white h-full w-auto flex gap-3 items-center whitespace-nowrap  font-semibold text-[14px] px-2 overflow-x-auto ">
+                        <button
+                            class=" dark:text-black dark:bg-white py-1.5 px-3 bg-gray-900 rounded-md text-white">All</button>
+                        <button
+                            class=" py-1.5 px-3 dark:bg-[rgb(30,29,29)] dark:text-gray-200 bg-gray-200 cursor-pointer hover:focus:outline-[1px] hover:focus:outline-sky-300 rounded-md ">music</button>
+                        <button
+                            class=" py-1.5 px-3 dark:bg-[rgb(30,29,29)] dark:text-gray-200 bg-[rgb(242,242,242)] cursor-pointer hover:focus:outline-[1px] hover:focus:outline-sky-300 rounded-md ">products</button>
+                        <button
+                            class=" py-1.5 dark:bg-[rgb(30,29,29)] dark:text-gray-200 px-3 bg-[rgb(242,242,242)] cursor-pointer hover:focus:outline-[1px] hover:focus:outline-sky-300 rounded-md ">self-confidence</button>
+                        <button
+                            class=" py-1.5 dark:bg-[rgb(30,29,29)] dark:text-gray-200 px-3 bg-[rgb(242,242,242)] cursor-pointer hover:focus:outline-[1px] hover:focus:outline-sky-300 rounded-md ">irani-music</button>
+                        <button
+                            class=" py-1.5 dark:bg-[rgb(30,29,29)] dark:text-gray-200 px-3 bg-[rgb(242,242,242)] cursor-pointer hover:focus:outline-[1px] hover:focus:outline-sky-300 rounded-md ">ui/ux</button>
+                        <button
+                            class=" py-1.5 dark:bg-[rgb(30,29,29)] dark:text-gray-200 px-3 bg-[rgb(242,242,242)] cursor-pointer hover:focus:outline-[1px] hover:focus:outline-sky-300 rounded-md ">javascript</button>
+                        <button
+                            class=" py-1.5 dark:bg-[rgb(30,29,29)] dark:text-gray-200 px-3 bg-[rgb(242,242,242)] cursor-pointer hover:focus:outline-[1px] hover:focus:outline-sky-300 rounded-md ">react.js</button>
+                        <button
+                            class=" py-1.5 dark:bg-[rgb(30,29,29)] dark:text-gray-200  px-3 bg-[rgb(242,242,242)] cursor-pointer hover:focus:outline-[1px] hover:focus:outline-sky-300 rounded-md ">afghan
+                            star</button>
+                        <button
+                            class=" py-1.5 px-3 dark:bg-[rgb(30,29,29)] dark:text-gray-200 bg-[rgb(242,242,242)] cursor-pointer hover:focus:outline-[1px] hover:focus:outline-sky-300 rounded-md ">ted
+                            talk</button>
+                        <button
+                            class=" py-1.5 px-3 dark:bg-[rgb(30,29,29)] dark:text-gray-200 bg-[rgb(242,242,242)] cursor-pointer hover:focus:outline-[1px] hover:focus:outline-sky-300 rounded-md ">playlists</button>
+                        <button
+                            class=" py-1.5 px-3 dark:bg-[rgb(30,29,29)] dark:text-gray-200 bg-[rgb(242,242,242)] cursor-pointer hover:focus:outline-[1px] hover:focus:outline-sky-300 rounded-md ">css
+                            animations</button>
+                        <button
+                            class=" py-1.5 px-3 dark:bg-[rgb(30,29,29)] dark:text-gray-200 bg-[rgb(242,242,242)] cursor-pointer hover:focus:outline-[1px] hover:focus:outline-sky-300 rounded-md ">css
+                            grid</button>
+                        <button
+                            class=" py-1.5 px-3 dark:bg-[rgb(30,29,29)] dark:text-gray-200 bg-[rgb(242,242,242)] cursor-pointer hover:focus:outline-[1px] hover:focus:outline-sky-300 rounded-md ">tailwind
+                            css</button>
+                        <button
+                            class=" py-1.5 px-3 dark:bg-[rgb(30,29,29)] dark:text-gray-200 bg-[rgb(242,242,242)] cursor-pointer hover:focus:outline-[1px] hover:focus:outline-sky-300 rounded-md ">bbc
+                            news</button>
+                        <button
+                            class=" py-1.5 px-3 dark:bg-[rgb(30,29,29)] dark:text-gray-200 bg-[rgb(242,242,242)] cursor-pointer hover:focus:outline-[1px] hover:focus:outline-sky-300 rounded-md ">bbc
+                            sport</button>
+                        <button
+                            class=" py-1.5 px-3 dark:bg-[rgb(30,29,29)] dark:text-gray-200 bg-[rgb(242,242,242)] cursor-pointer hover:focus:outline-[1px] hover:focus:outline-sky-300 rounded-md ">bbc
+                            politics</button>
+                    </div>
+                    <button @click="$refs.list.scrollBy({left:300, behavior: 'smooth'})"
+                        class=" p-1 bg-gray-300  hover:bg-gray-200 cursor-pointer rounded-full ">
+                        <i class="fa-solid fa-angle-right text-xl"></i></button>
+                </div>
+            </div>
+            <div class=" h-fit w-full mt-1 flex flex-col gap-2">
+                <div class="md:flex   items-start bg-gray-100 dark:bg-black/20 hover:bg-sky-400/20 p-1.5 rounded-xl relative dark:text-gray-50"
+                    x-data=" { openDetails:false}">
+                    <img src="img/13405023_5214520.jpg" class=" md:h-33 h-66 rounded-xl w-auto" alt="">
+                    <div class="ml-0.5">
+                        <h1 class="font-semibold text-[16px]">Mortaza Pashaei(_Qalbi Khijalaty_) </h1>
+                        <p class=" text-[12px] text-gray-700 dark:text-gray-200 font-semibold mt-2">JD Hamid39</p>
+                        <span class=" text-[12px] text-gray-700 dark:text-gray-200 font-semibold">120K views • 2 weeks
+                            ago</span>
+                    </div>
+                    <button @click="openDetails = !openDetails"
+                        class=" absolute right-4 bottom-12 md:relative md:bottom-0 md:right-0 rounded-2xl"><i
+                            class="fa-solid flex justify-center fa-ellipsis-vertical text-base   cursor-pointer "></i></button>
+                    <div class="absolute right-0 top-5 p-2 w-60 dark:bg-[rgb(16,15,15)]  bg-white rounded-xl shadow-xl border-[1px] border-gray-500  z-50"
+                        x-show="openDetails" @click.outside=" openDetails = false"
+                        x-transition:enter="transition ease-out duration-200"
+                        x-transition:enter-start="opacity-0 scale-95" x-transition:enter-end="opacity-100 scale-100"
+                        x-transition:leave="transition ease-in duration-150"
+                        x-transition:leave-start="opacity-100 scale-100" x-transition:leave-end="opacity-0 scale-95">
+                        <button
+                            class="flex items-center gap-4 w-full px-4 py-3 dark:hover:bg-gray-800 hover:bg-gray-100">
+                            <i class="fa-solid fa-list"></i>
+                            <span>Add to queue</span>
+                        </button>
+
+                        <button
+                            class="flex items-center gap-4 w-full px-4 py-3 dark:hover:bg-gray-800 hover:bg-gray-100">
+                            <i class="fa-regular fa-clock"></i>
+                            <span>Save to Watch later</span>
+                        </button>
+
+                        <button
+                            class="flex items-center gap-4 w-full px-4 py-3 dark:hover:bg-gray-800 hover:bg-gray-100">
+                            <i class="fa-regular fa-bookmark"></i>
+                            <span>Save to playlist</span>
+                        </button>
+
+                        <button
+                            class="flex items-center gap-4 w-full px-4 py-3 dark:hover:bg-gray-800 hover:bg-gray-100">
+                            <i class="fa-solid fa-download"></i>
+                            <span>Download</span>
+                        </button>
+
+                        <button
+                            class="flex items-center gap-4 w-full px-4 py-3 dark:hover:bg-gray-800 hover:bg-gray-100">
+                            <i class="fa-solid fa-share"></i>
+                            <span>Share</span>
+                        </button>
+
+                        <button
+                            class="flex items-center gap-4 w-full px-4 py-3 dark:hover:bg-gray-800 hover:bg-gray-100">
+                            <i class="fa-regular fa-circle-xmark"></i>
+                            <span>Not interested</span>
+                        </button>
+
+                    </div>
+                </div>
+
+
+                <div class="md:flex   items-start bg-gray-100 dark:bg-black/20 hover:bg-sky-400/20 p-1.5 rounded-xl relative dark:text-gray-50"
+                    x-data=" { openDetails:false}">
+                    <img src="img/10308628_18361499.jpg" class=" md:h-33 h-66 rounded-xl w-auto" alt="">
+                    <div class="ml-0.5">
+                        <h1 class="font-semibold text-[16px]">Mortaza Pashaei(_Qalbi Khijalaty_) </h1>
+                        <p class=" text-[12px] text-gray-700 dark:text-gray-200 font-semibold mt-2">JD Hamid39</p>
+                        <span class=" text-[12px] text-gray-700 dark:text-gray-200 font-semibold">120K views • 2 weeks
+                            ago</span>
+                    </div>
+                    <button @click="openDetails = !openDetails"
+                        class=" absolute right-4 bottom-12 md:relative md:bottom-0 md:right-0 rounded-2xl"><i
+                            class="fa-solid flex justify-center fa-ellipsis-vertical text-base   cursor-pointer "></i></button>
+                    <div class="absolute right-0 top-5 p-2 w-60 dark:bg-[rgb(16,15,15)]  bg-white rounded-xl shadow-xl border-[1px] border-gray-500  z-50"
+                        x-show="openDetails" @click.outside=" openDetails = false"
+                        x-transition:enter="transition ease-out duration-200"
+                        x-transition:enter-start="opacity-0 scale-95" x-transition:enter-end="opacity-100 scale-100"
+                        x-transition:leave="transition ease-in duration-150"
+                        x-transition:leave-start="opacity-100 scale-100" x-transition:leave-end="opacity-0 scale-95">
+                        <button
+                            class="flex items-center gap-4 w-full px-4 py-3 dark:hover:bg-gray-800 hover:bg-gray-100">
+                            <i class="fa-solid fa-list"></i>
+                            <span>Add to queue</span>
+                        </button>
+
+                        <button
+                            class="flex items-center gap-4 w-full px-4 py-3 dark:hover:bg-gray-800 hover:bg-gray-100">
+                            <i class="fa-regular fa-clock"></i>
+                            <span>Save to Watch later</span>
+                        </button>
+
+                        <button
+                            class="flex items-center gap-4 w-full px-4 py-3 dark:hover:bg-gray-800 hover:bg-gray-100">
+                            <i class="fa-regular fa-bookmark"></i>
+                            <span>Save to playlist</span>
+                        </button>
+
+                        <button
+                            class="flex items-center gap-4 w-full px-4 py-3 dark:hover:bg-gray-800 hover:bg-gray-100">
+                            <i class="fa-solid fa-download"></i>
+                            <span>Download</span>
+                        </button>
+
+                        <button
+                            class="flex items-center gap-4 w-full px-4 py-3 dark:hover:bg-gray-800 hover:bg-gray-100">
+                            <i class="fa-solid fa-share"></i>
+                            <span>Share</span>
+                        </button>
+
+                        <button
+                            class="flex items-center gap-4 w-full px-4 py-3 dark:hover:bg-gray-800 hover:bg-gray-100">
+                            <i class="fa-regular fa-circle-xmark"></i>
+                            <span>Not interested</span>
+                        </button>
+
+                    </div>
+                </div>
+
+            </div>
+            <div class=" block md:hidden" x-data="{replies:false}">
+                <div class=" w-full h-fit flex gap-7 mt-3 ">
+                    <h1 class=" h-fit text-xl font-semibold dark:text-white tracking-tighter">10 comments</h1>
+                    <button class=" text-base font-semibold text-gray-700"><i
+                            class="fa-solid fa-arrow-down-wide-short"></i>Sort by</button>
+                </div>
+                <div class=" flex gap-4 mt-3">
+                    <img src="img/OIF.jpg" class="h-8 w-8 rounded-full" alt="">
+                    <div class=" flex-1">
+                        <input type="text" placeholder="add a comment"
+                            class="w-full border-b border-gray-400 bg-transparent outline-none  pb-2  dark:text-white">
+                    </div>
+                </div>
+                <div class="flex gap-3 mt-6 dark:text-white">
+
+                    <!-- User avatar -->
+                    <img src="img/OIF.jpg" class="w-10 h-10 rounded-full object-cover">
+
+                    <div class="flex-1">
+
+                        <!-- username -->
+                        <div class="flex items-center gap-2">
+                            <span class="font-semibold text-sm">@alisina</span>
+                            <span class="text-gray-500 text-sm">4 days ago</span>
+                        </div>
+
+                        <!-- comment -->
+                        <p class="mt-1 text-sm">
+                            This is the best video I have ever seen.
+                        </p>
+
+                        <!-- buttons -->
+                        <div class="flex items-center gap-5 mt-2 reaction">
+
+                            <button class="likeBtn flex items-center gap-1">
+                                <i class="likeIcon fa-regular text-sm fa-thumbs-up"></i>
+                                <span class="likeCount">8</span>
+                            </button>
+
+                            <button class="dislikeBtn">
+                                <i class="dislikeIcon fa-regular fa-thumbs-down text-sm "></i>
+                            </button>
+
+                            <button @click="replies = !replies" class="font-semibold text-sm">
+                                Reply
+                            </button>
+
+                        </div>
+
+                    </div>
+                </div>
+                <div x-show="replies" class=" h-fit w-auto pl-16 dark:text-white">
+                    <div class=" flex gap-4 mt-3">
+                        <img src="img/OIF.jpg" class="h-8 w-8 rounded-full" alt="">
+                        <div class=" flex-1">
+                            <input type="text" placeholder="add a comment"
+                                class="w-full border-b border-gray-400 bg-transparent outline-none  pb-2  dark:text-white">
+                        </div>
+                    </div>
+                    <div class=" w-full flex gap-4 justify-end mr-4 items-center">
+                        <button @click="replies = false"
+                            class=" text-sm border-gray-400 border-[1px] md:text-[18px] font-semibold px-3 py-2 hover:bg-gray-300 dark:bg-white/30 dark:hover:bg-white/20 dark:text-white backdrop-blur-sm bg-amber-100/50 rounded">cancel</button>
+                        <button
+                            class="text-sm border-gray-400 border-[1px] md:text-[18px]  font-semibold px-3 py-2 hover:bg-gray-300 dark:bg-white/30 dark:hover:bg-white/20 dark:text-white backdrop-blur-sm bg-amber-100/50 rounded">reply</button>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+
+    </main>
+
+
+    <script src="js/data.js"></script>
+    <script src="src/output.js"></script>
+</body>
+
+</html>

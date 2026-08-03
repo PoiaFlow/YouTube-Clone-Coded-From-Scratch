@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.2",
+    "alpinejs": "^3.15.12",
+    "tailwindcss": "^4.3.2"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.1"
+  }
+}
