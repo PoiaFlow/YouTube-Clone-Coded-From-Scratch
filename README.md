@@ -67,19 +67,34 @@ Building this project helped me improve my understanding of:
 - Recreating real-world website interfaces.
 - Improving attention to detail in frontend development.
 
-## 👨‍💻 Developer
 
-**Developed by:** Ali Poia
-
-**Brand:** PoiaFlow
-
-Building digital experiences through creativity and code.
-
-- GitHub: [Your GitHub Profile](https://github.com/amiralidanish62)
-- Instagram: [@poiaflow_org](https://www.instagram.com/poiaflow_org/)
-
----
 
 ⭐ If you like this project, consider giving it a star!
 
 **Note:** This project is created for educational and portfolio purposes and is not affiliated with or endorsed by YouTube or Google.
+
+🏢 Developed By
+
+PoiaFlow — Digital Solutions
+
+We provide modern digital solutions, including:
+
+Website Development
+Web Application Development
+SEO Services
+Paid Advertising
+Digital Marketing
+⸻
+
+📬 Contact & Connect
+
+- Instagram: [@poiaflow_org](https://www.instagram.com/poiaflow_org/)
+- GitHub Organization: [poiaflow](https://www.github.com/poiaflow/)
+
+
+
+For business inquiries, collaborations, or custom software development, feel free to connect with PoiaFlow.
+
+⸻
+
+© 2026 PoiaFlow. All Rights Reserved.
